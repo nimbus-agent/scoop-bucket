@@ -1,12 +1,12 @@
 {
-  "version": "12.19.1",
+  "version": "12.19.2",
   "description": "Local-first AI agent framework (headless gateway + CLI)",
   "homepage": "https://github.com/nimbus-agent/Nimbus",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nimbus-agent/Nimbus/releases/download/v12.19.1/nimbus-headless-windows-x64.zip",
-      "hash": "a8360c50ab25599692c87e266dbfe1b4c0072afed45e54bf1d8b4a8d47a83840"
+      "url": "https://github.com/nimbus-agent/Nimbus/releases/download/v12.19.2/nimbus-headless-windows-x64.zip",
+      "hash": "d48c608e7a1ac2b77400c6fd70ba4aaf807cb872b4d3851397c8f2a5063346fb"
     }
   },
   "bin": [
